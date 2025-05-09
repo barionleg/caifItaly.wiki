@@ -30,7 +30,7 @@ https://www.arte.tv/fr/videos/051897-001-A/paris-berlin-destins-croises-1-4/
 
 many people interesting: _what symbole are beside RTAP? _ It is a d'BinärGates, oder PORTE De BINAR to arrive to other islands, continents, moons or planets, but not into the Sun, like STAR GATES (directed to the bright hole on the [Sky](https://aibolem.github.io/spacekit/examples/modifiable-meteor-shower/index.html) :)
 
-![image](https://github.com/user-attachments/assets/6a26fdd7-a353-4860-afb4-785b4a1a9fa3)
+[![image](https://github.com/user-attachments/assets/6a26fdd7-a353-4860-afb4-785b4a1a9fa3)](https://barionleg.github.io/GalaxyViewer/)
 
 Powered by [MEIRUNE](http://mierune.co.jp/)
 
