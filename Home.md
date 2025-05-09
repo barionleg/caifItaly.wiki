@@ -20,6 +20,13 @@ linked track: https://barionleg.github.io/caifItaly/#m=12/48.85828/2.33047&l=E&n
 
 ![image](https://github.com/user-attachments/assets/e37b674f-7c9b-4c6d-864a-52bed0535561)
 
+Play With My Charts, Compare etc ... წაითამაშედ ჩემი ჩარტებით, გამოიცანით ვისრაელის ... 
+
+ეს ხუმრობაა და გასართობი ხასიათის ... det är ett skoj och för att spela vemvadventär
+
+![image](https://github.com/user-attachments/assets/7145262a-f051-4ff3-aaed-726234dccbba)
+
+
 ![image](https://github.com/user-attachments/assets/7cb8556a-9a3b-4d78-b77e-3a495f24c98b)
 
 
