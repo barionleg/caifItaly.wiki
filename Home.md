@@ -15,8 +15,7 @@ linked track: https://barionleg.github.io/caifItaly/#m=12/48.85828/2.33047&l=E&n
 
 ![image](https://github.com/user-attachments/assets/e37b674f-7c9b-4c6d-864a-52bed0535561)
 
-## PARIS d'BERLIN d'OK EPISOdES ([1](https://www.arte.tv/fr/videos/051897-001-A/paris-berlin-destins-croises-1-4)/
-/4)
+## PARIS d'BERLIN d'OK EPISOdES ([1](https://www.arte.tv/fr/videos/051897-001-A/paris-berlin-destins-croises-1-4)/4)
 
 ([2](https://www.arte.tv/fr/videos/051897-001-A/paris-berlin-destins-croises-2-4/)/4) ([3](https://www.arte.tv/fr/videos/051897-001-A/paris-berlin-destins-croises-3-4/)/4) ([4](https://www.arte.tv/fr/videos/051897-001-A/paris-berlin-destins-croises-1-4/)/4)
 
