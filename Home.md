@@ -29,8 +29,8 @@ Play With My Charts, Compare etc ... წაითამაშედ ჩემი
 
 https://barionleg.github.io/Gold-Silver-Ratio-Metal-Chart/
 
-![image](https://github.com/user-attachments/assets/7cb8556a-9a3b-4d78-b77e-3a495f24c98b)
-
+[![image](https://github.com/user-attachments/assets/7cb8556a-9a3b-4d78-b77e-3a495f24c98b)
+](https://barionleg.github.io/caifItaly/#m=12/48.85828/2.33047&l=E&nktl=5qByrp30sp3_PhMulUejmw)
 
 ## PARIS d'BERLIN d'OK EPISOdES ([1](https://www.arte.tv/fr/videos/051897-001-A/paris-berlin-destins-croises-1-4)/4)
 
