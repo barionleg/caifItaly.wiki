@@ -24,8 +24,10 @@ Play With My Charts, Compare etc ... წაითამაშედ ჩემი
 
 ეს ხუმრობაა და გასართობი ხასიათის ... det är ett skoj och för att spela vemvadventär
 
-![image](https://github.com/user-attachments/assets/7145262a-f051-4ff3-aaed-726234dccbba)
+[![image](https://github.com/user-attachments/assets/7145262a-f051-4ff3-aaed-726234dccbba)
+](https://barionleg.github.io/Gold-Silver-Ratio-Metal-Chart/)
 
+https://barionleg.github.io/Gold-Silver-Ratio-Metal-Chart/
 
 ![image](https://github.com/user-attachments/assets/7cb8556a-9a3b-4d78-b77e-3a495f24c98b)
 
