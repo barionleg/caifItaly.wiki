@@ -24,6 +24,15 @@ https://www.arte.tv/fr/videos/051897-001-A/paris-berlin-destins-croises-1-4/
 
 ![image](https://github.com/user-attachments/assets/816f8bac-ea83-4e2c-84a6-00b9ac5f6280)
 
+many people interesting: _what symbole are beside RTAP? _ It is a d'BinärGates, oder PORTE De BINAR to arrive to other islands, continents, moons or planets, but not into the Sun, like STAR GATES (directed to the bright hole on the [Sky](https://aibolem.github.io/spacekit/examples/modifiable-meteor-shower/index.html) :)
+
+![image](https://github.com/user-attachments/assets/6a26fdd7-a353-4860-afb4-785b4a1a9fa3)
+
+Powered by [MEIRUNE](http://mierune.co.jp/)
+
+https://barionleg.github.io/leaflet.control.opacity/
+
+[![image](https://github.com/user-attachments/assets/768237ed-e45d-4513-92a5-5313f1ce7fe9)](https://github.com/barionleg/ABC_ub_particles/wiki)
 
 https://barionleg.github.io/caifItaly/#m=8/49.73868/33.45886&l=O
 
