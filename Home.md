@@ -1,21 +1,20 @@
-[Welcome to the caifItaly wiki!
-](https://github.com/barionleg/caifItaly/wiki/Home/)
+[Welcome to the caifItaly by CÅ$ANÅSTRÄ MAPS wiki!](https://github.com/barionleg/caifItaly/wiki/Home/)
 
 composersunion.ge@musician.org
 
 
-CÅ$ANÅSTRÄ
+CÅ$ANÅSTRÄ MAPS (თუმცა ზოგნი კითხულობდნენ კოზანოსტრა ... თუმცა კაზა ნაშ ტრე, ანუ სახლი ჩვენი ხის ... თუმცა თუ გნებავთ, გაამოთ გეთაყვა ... )
 CÅdANÅSTRÄ ÄRTSÅИAbÅC
 
 🎼♭ÄRTfeltsson
 
-[PARIS Fr d'bÅRelief](https://barionleg.github.io/caifItaly/#m=12/48.85828/2.33047&l=E&nktl=5qByrp30sp3_PhMulUejmw)
+# [PARIS Fr d'bÅRelief](https://barionleg.github.io/caifItaly/#m=12/48.85828/2.33047&l=E&nktl=5qByrp30sp3_PhMulUejmw)
 
 linked track: https://barionleg.github.io/caifItaly/#m=12/48.85828/2.33047&l=E&nktl=5qByrp30sp3_PhMulUejmw
 
 ![image](https://github.com/user-attachments/assets/e37b674f-7c9b-4c6d-864a-52bed0535561)
 
-PARIS d'BERLIN d'OK EPISOdES ([1](https://www.arte.tv/fr/videos/051897-001-A/paris-berlin-destins-croises-1-4)/
+## PARIS d'BERLIN d'OK EPISOdES ([1](https://www.arte.tv/fr/videos/051897-001-A/paris-berlin-destins-croises-1-4)/
 /4)
 
 ([2](https://www.arte.tv/fr/videos/051897-001-A/paris-berlin-destins-croises-2-4/)/4) ([3](https://www.arte.tv/fr/videos/051897-001-A/paris-berlin-destins-croises-3-4/)/4) ([4](https://www.arte.tv/fr/videos/051897-001-A/paris-berlin-destins-croises-1-4/)/4)
