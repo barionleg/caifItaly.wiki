@@ -9,6 +9,22 @@ CÅdANÅSTRÄ ÄRTSÅИAbÅC
 
 🎼♭ÄRTfeltsson
 
+[PARIS Fr d'bÅRelief](https://barionleg.github.io/caifItaly/#m=12/48.85828/2.33047&l=E&nktl=5qByrp30sp3_PhMulUejmw)
+
+linked track: https://barionleg.github.io/caifItaly/#m=12/48.85828/2.33047&l=E&nktl=5qByrp30sp3_PhMulUejmw
+
+![image](https://github.com/user-attachments/assets/e37b674f-7c9b-4c6d-864a-52bed0535561)
+
+PARIS d'BERLIN d'OK EPISOdES ([1](https://www.arte.tv/fr/videos/051897-001-A/paris-berlin-destins-croises-1-4)/
+/4)
+
+([2](https://www.arte.tv/fr/videos/051897-001-A/paris-berlin-destins-croises-2-4/)/4) ([3](https://www.arte.tv/fr/videos/051897-001-A/paris-berlin-destins-croises-3-4/)/4) ([4](https://www.arte.tv/fr/videos/051897-001-A/paris-berlin-destins-croises-1-4/)/4)
+
+https://www.arte.tv/fr/videos/051897-001-A/paris-berlin-destins-croises-1-4/
+
+![image](https://github.com/user-attachments/assets/816f8bac-ea83-4e2c-84a6-00b9ac5f6280)
+
+
 https://barionleg.github.io/caifItaly/#m=8/49.73868/33.45886&l=O
 
 ![image](https://github.com/user-attachments/assets/48ac2957-14af-4fe8-8745-4351c776f707)
