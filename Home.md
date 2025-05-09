@@ -28,7 +28,7 @@ https://www.arte.tv/fr/videos/051897-001-A/paris-berlin-destins-croises-1-4/
 
 ![image](https://github.com/user-attachments/assets/816f8bac-ea83-4e2c-84a6-00b9ac5f6280)
 
-many people interesting: _what symbole are beside RTAP? _ It is a d'BinärGates, oder PORTE De BINAR to arrive to other islands, continents, moons or planets, but not into the Sun, like STAR GATES (directed to the bright hole on the [Sky](https://aibolem.github.io/spacekit/examples/modifiable-meteor-shower/index.html) :)
+many people interesting: _what symbole are beside RTAP? _ It is a d'BinärGates, oder PORTE De BINAR to arrive to other islands, continents, moons or planets, but not into the Sun, like STAR GATES (directed to the bright hole on the Sky [see meteor shower awoid by our brawe "garbidgeman" robots on orbit, destroy them almost everyday and collecting megatonnes of energy ... sending to earth just purity rests of Chemie & Physic synthesis. Enjoy, it's made for you, but pleace do not forget me & my stereo family ](https://aibolem.github.io/spacekit/examples/modifiable-meteor-shower/index.html) :)
 
 
 ###### little image of Travellers ₾ate is clickable
