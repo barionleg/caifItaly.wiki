@@ -30,7 +30,6 @@ https://www.arte.tv/fr/videos/051897-001-A/paris-berlin-destins-croises-1-4/
 
 many people interesting: _what symbole are beside RTAP? _ It is a d'BinärGates, oder PORTE De BINAR to arrive to other islands, continents, moons or planets, but not into the Sun, like STAR GATES (directed to the bright hole on the [Sky](https://aibolem.github.io/spacekit/examples/modifiable-meteor-shower/index.html) :)
 
-<img src="https://raw.githubusercontent.com/aibolem/WebWorldWind/refs/heads/master/examples/data/blageos.png" height="20"/>
 
 ###### little image of Travellers ₾ate is clickable
 
@@ -56,3 +55,9 @@ https://barionleg.github.io/caifItaly/#m=18/42.10223/78.13774&l=I
 
 
 [ТРОО₽ФЕЙ ВОЗВРАЩАЮТЬСЯR](https://barionleg.github.io/caifItaly/#m=7/42.62183/43.14331&l=I)
+
+uPpdated 20250509
+
+[ლი ბ.](https://github.com/barionleg/ABC_ub_particles/wiki)
+
+<img src="https://raw.githubusercontent.com/aibolem/WebWorldWind/refs/heads/master/examples/data/blageos.png" height="20"/>
